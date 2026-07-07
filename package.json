@@ -1,0 +1,25 @@
+{
+  "name": "genai",
+  "version": "1.0.0",
+  "description": "Ai programming development",
+  "homepage": "https://github.com/SanjaySorathiya/genai#readme",
+  "bugs": {
+    "url": "https://github.com/SanjaySorathiya/genai/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SanjaySorathiya/genai.git"
+  },
+  "license": "ISC",
+  "author": "Sanjay",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "openai": "^6.45.0",
+    "tiktoken": "^1.0.22"
+  }
+}
